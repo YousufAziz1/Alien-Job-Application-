@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PERA — Application Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@400;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="apply">
+  <div class="stars"></div>
+  <header class="page-header container">
+    <h1>Universal Application Form</h1>
+    <p class="sub">Transmit your details to Earth HQ securely (and hilariously).</p>
+  </header>
+
+  <main class="container">
+    <form id="application-form" class="card">
+      <div class="form-row">
+        <label for="alienName">Alien Name 👽</label>
+        <input type="text" id="alienName" name="alienName" required placeholder="e.g., Zog the Merciful" />
+      </div>
+      <div class="form-row">
+        <label for="nativePlanet">Native Planet 🌠</label>
+        <input type="text" id="nativePlanet" name="nativePlanet" required placeholder="e.g., Nebulon-5" />
+      </div>
+      <div class="form-row">
+        <label for="preferredJob">Preferred Job 🌍</label>
+        <select id="preferredJob" name="preferredJob" required>
+          <option value="">Loading intergalactic roles...</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="powers">Special Powers ✨</label>
+        <input type="text" id="powers" name="powers" placeholder="Invisibility, laser-eye HR compliance, etc." />
+      </div>
+      <div class="form-row">
+        <label for="why">Why should we hire you?</label>
+        <textarea id="why" name="why" rows="4" placeholder="Convince our HR overlords in 3-5 dimensions"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Application</button>
+    </form>
+
+    <div id="submit-status" class="submit-status hidden">
+      <div class="rocket-lane">
+        <div class="rocket" aria-hidden="true">🚀</div>
+      </div>
+      <p class="funny-msg">Application transmitted to Earth HQ. Expect reply within 300 light years.</p>
+      <div class="cta-group">
+        <a class="btn btn-ghost" href="index.html">Return Home</a>
+        <a class="btn btn-accent" href="jobs.html">Find More Jobs</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="apply.html" class="active">Apply</a>
+        <a href="about.html">About</a>
+      </nav>
+      <p>© 2025 PERA</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
